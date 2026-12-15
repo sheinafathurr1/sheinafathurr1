@@ -35,6 +35,7 @@
 <text x="676.0" y="156.2" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#9a9a9a" text-anchor="middle">5</text>
 <rect x="660.7" y="164.2" width="30.7" height="9.8" rx="3" fill="#ffffff" fill-opacity="0.42" />
 <text x="676.0" y="194" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#b3b3b3" text-anchor="middle">Nov</text>
-<rect x="722.0" y="174.0" width="30.7" height="0.0" rx="3" fill="#ffffff" fill-opacity="0.35" />
+<text x="737.3" y="162.1" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#9a9a9a" text-anchor="middle">2</text>
+<rect x="722.0" y="170.1" width="30.7" height="3.9" rx="3" fill="#ffffff" fill-opacity="0.38" />
 <text x="737.3" y="194" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#b3b3b3" text-anchor="middle">Dec</text>
 </svg>
